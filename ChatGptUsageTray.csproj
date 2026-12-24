@@ -1,0 +1,17 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net9.0-windows</TargetFramework>
+    <UseWPF>true</UseWPF>
+    <UseWindowsForms>true</UseWindowsForms>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <AssemblyName>ChatGPT 사용량 표시</AssemblyName>
+    <RootNamespace>ChatGptUsageTray</RootNamespace>
+    <ApplicationIcon>assets\codex-gauge.ico</ApplicationIcon>
+    <UseAppHost>true</UseAppHost>
+  </PropertyGroup>
+  <ItemGroup>
+    <Content Include="assets\codex-gauge.ico" />
+  </ItemGroup>
+</Project>

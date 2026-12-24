@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+  <rect x="8" y="8" width="240" height="240" rx="48" fill="#101014" stroke="#c026d3" stroke-width="10"/>
+  <path d="M56 160a72 72 0 1 1 144 0" fill="none" stroke="#5b216b" stroke-width="24" stroke-linecap="round"/>
+  <path d="M56 160a72 72 0 0 1 92-68" fill="none" stroke="#c026d3" stroke-width="24" stroke-linecap="round"/>
+  <circle cx="128" cy="160" r="16" fill="#fff"/>
+  <path d="M128 160l46-55" stroke="#fff" stroke-width="12" stroke-linecap="round"/>
+  <text x="128" y="211" text-anchor="middle" font-family="Consolas, monospace" font-size="28" font-weight="700" fill="#fff">CODEX</text>
+</svg>
